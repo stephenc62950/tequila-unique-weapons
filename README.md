@@ -5,8 +5,9 @@ Les 130 armes uniques de GTA VI : 128 sur la carte, plus les 2 de l'édition Ult
 ## Installation
 
 1. Lanceur Tequila : **Mods → Installed**, activer **VISE**.
-2. Copier `unique_weapons.luau` **et le dossier `unique_weapons`** (les icônes) dans `native\scripts` (rendu natif) ou `scripts` (rendu classique).
-3. En jeu, ouvrir le menu VISE, puis **Extensions & Custom Menus → Armes uniques**.
+2. Télécharger et extraire le zip de la [dernière version](https://github.com/stephenc62950/tequila-unique-weapons/releases/latest).
+3. Jeu fermé, copier `unique_weapons.luau` **et le dossier `unique_weapons`** (les icônes) dans `native\scripts` (rendu natif) ou `scripts` (rendu classique).
+4. En jeu, ouvrir le menu VISE, puis **Extensions & Custom Menus → Armes uniques**.
 
 ## Icônes
 
