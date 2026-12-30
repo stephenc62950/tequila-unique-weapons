@@ -41,7 +41,7 @@ Licence GPL-3.0 (`LICENSE`).
 - Based on Save Garage by NotHGM (https://github.com/NotHGM/save-garage) : identifiants des armes. Voir `NOTICE-save-garage`. Ce mod n'est pas Save Garage et n'est pas soutenu par NotHGM.
 - Leonida-Map-Tracker (https://github.com/dimouch-design/Leonida-Map-Tracker) : détection par l'inventaire.
 - CompletionistVI (https://github.com/bigFloofster/completionistVI, MIT) : la statistique « collecté » du jeu.
-- Viced.gg (https://viced.gg/interactive-map) : position de Bae-Luxe's Bat, Bae-Luxe's W-10 et Roxy's W-10.
+- Viced.gg (https://viced.gg/interactive-map) : position de Bae-Luxe's Bat, Bae-Luxe's W-10, Roxy's W-10, Dumpster K17 MCD, Mister Mangrove Laird 350, Cold War 556 et Brainwasher 1922.
 - Positions : LeonidaInteractiveMap (MapGenie), gta6map.io, Gamersky. Types d'armurerie : Gamersky.
 - LeonidaCollectibles (https://github.com/GiggleX/LeonidaCollectibles, GPL-3.0) : adresses du repère sélectionné sur la carte.
 - Moyens d'obtention : vérifiés avec PowerPyx, All Things How, MapGenie et Gamersky.
